@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto",
+        sans-serif;
+
+}
+
+:root {
+    --family1--: "Playfair Display", serif;
+    --family2--: "Roboto", sans-serif;
+    --lc--: rgb(6, 194, 106) !important;
+
+}
+
+
+input::placeholder {
+    padding: 0 5px;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+body{
+    overflow-x: hidden;
+}
+.textcolor:hover {
+    color: var(--lc--) !important;
+
+}
+.textcolor1:hover {
+    color: var(--lc--) !important;
+    border: 1px solid var(--lc--)!important;
+
+}
+
+.color-c {
+    background-color: rgba(6, 194, 106, 0.212);
+    padding: 10px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+
+}
+
+.color-c:hover {
+    border: 2px solid var(--lc--);
+}
+
+.top-search {
+    display: none;
+    transition: all 1s ease;
+}
+
+.btn:hover {
+    background-color: rgb(5, 141, 77) !important;
+    transition: .4s all ease;
+
+}
+
+.navin{
+    display: none;
+}
+.hovercard2:hover img {
+    content: url("images/filter-2.png");
+}
+.hovercard2:hover .h11{
+    color: white!important;
+    
+}
+.hovercard2:hover{
+    background-color: var(--lc--)!important;
+    transition: .5s ease;
+}
+
+
+
+.hovercard3:hover img {
+    content: url("images/filter-3.png");
+}
+
+.hovercard3:hover .h11 {
+    color: white !important;
+
+}
+
+.hovercard3:hover {
+    background-color: var(--lc--) !important;
+    transition: .5s ease;
+}
+
+
+
+
+.hovercard4:hover img {
+    content: url("images/filter-1.png");
+}
+
+.hovercard4:hover .h11 {
+    color: white !important;
+
+}
+
+.hovercard4:hover {
+    background-color: var(--lc--) !important;
+    transition: .5s ease;
+}
+.icons {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 28%;
+  
+    left: 34%;
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    cursor: pointer;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.pad {
+    padding: 10px;
+    background-color: var(--lc--);
+    border-radius: 50%;
+
+}
+
+.pad:hover {
+    color: rgb(235, 231, 231);
+    background: #000;
+    transition: all .4s ease;
+}
+.pad:active {
+    color: rgb(235, 231, 231);
+    background: #000;
+    transition: all .4s ease;
+}
+
+
+
+.l:hover .icons {
+     opacity: 1;
+    visibility: visible;
+    z-index: 9999; 
+    /* position: relative; */
+}
+.l{
+
+    border: 2px solid transparent;
+}
+.l:hover img{
+
+    opacity: 0.5;
+    transition: all .3s ease;
+}
+.l:hover{
+    transition: all .3s ease;
+    border: 2px solid var(--lc--);
+}
+.form-control::placeholder{
+font-size: 20px;
+padding-left: 20px;
+}
+/* ********************************************************************* */
+/* main */
+.hero-right img {
+    height: 80%;
+    width: 80%;
+    margin-top: 90px;
+    max-width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-right {
+    background-image: url(images/hero-right-bg.png);
+    height: 60vh;
+    width: 48vw;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top;
+}
+
+.hero-left {
+    background-image: url(images/hero-left-bg.png);
+    height: 60vh;
+    width: 48vw;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-position: center bottom;
+}
+
+/* section2  */
+
+.after {
+    background-color: rgb(5, 141, 78);
+    background-image: url(images/partner-left-bg.png);
+    width: 100%;
+    height: 40vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+.bg-main{
+    background-image: url(images/cta-bg.png);
+        height: 60vh;
+        width: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+
+}
+.bga{
+    background-image: url(images/partner-left-bg.png);
+        height: 60%;
+        width: 50%;
+        margin-top: auto!important;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: left bottom;
+}
+.bgb{
+    background-image: url(images/partner-right-bg.png);
+        height: 70%;
+        width: 50%;
+        margin-bottom: auto!important;
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: right top;
+}
+.cart1 {
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: all 0.5s ease;
+}
+
+.same {
+    transform: translateY(-10px);
+    transition: all 0.5s ease;
+}
+.productname:hover{
+    color: var(--lc--)!important;
+}
+
+/* When .l is hovered */
+.l1:hover .same {
+    transition: all 0.5s ease;
+    transform: translateY(0);
+}
+
+.l1:hover .star1 {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: all 0.5s ease;
+    position: absolute;
+    left: 50%;
+}
+.star1{
+    transition: all 0.5s ease;
+        
+}
+
+.l1:hover .cart1 {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+.of {
+    display: none !important;
+}
+
+/* media qerry */
+
+
+/* ---------- HERO BASE ---------- */
+
+
+
+
+/* ---------- LARGE SCREENS ---------- */
+@media (min-width: 1200px) {
+    .hero {
+        flex-direction: row;
+    }
+}
+
+/* ---------- MEDIUM SCREENS (TABLETS) ---------- */
+@media (max-width: 992px) {
+    body{
+        overflow-x: hidden!important;
+    }
+.of {
+        display: flex !important;
+    }
+    .product {
+            width: 48% !important;
+        }
+    header ul{
+        display: none!important;
+    }
+    .hero {
+        flex-direction: row;
+        height: auto;
+
+        padding: 80px 0;
+    }
+
+    .hero-left h1 {
+        font-size: 2.2rem;
+        line-height: 1.3;
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+    }
+
+    .hero-left a {
+        margin: 0 auto;
+        width: 180px;
+        height: 60px;
+    }
+
+    .hero-right img {
+        width: 70%;
+        margin-top: 40px;
+    }
+
+    .after-hero {
+        flex-direction: column;
+        gap: 33px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: row;
+    }
+
+    .hero-right {
+        display: none;
+    }
+
+    .hero-left{
+        margin: 0 auto;
+    }
+    .a1{
+        width: 100%!important;
+    }
+          .product {
+              width: 100% !important;
+          }
+          
+}
